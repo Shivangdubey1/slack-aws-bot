@@ -13,6 +13,8 @@ A serverless Retrieval-Augmented Generation (RAG) Slack bot built on **AWS Lambd
    * When a user `@mentions` the bot in a channel (`app_mention`) or sends a direct message (`message.im`), Lambda queries Pinecone's `/documents/search` endpoint for the top 5 semantically matching messages.
    * The retrieved messages and question are sent to **Google Gemini** (`gemini-3.5-flash-lite` with automatic fallback across available Flash/Hydrogen models).
    * Lambda posts the grounded answer back to Slack via `chat.postMessage`.
+## Architecture
+[architecture.jpeg]
 
 ## Tech Stack
 
