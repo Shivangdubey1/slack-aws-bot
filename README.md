@@ -14,7 +14,7 @@ A serverless Retrieval-Augmented Generation (RAG) Slack bot built on **AWS Lambd
    * The retrieved messages and question are sent to **Google Gemini** (`gemini-3.5-flash-lite` with automatic fallback across available Flash/Hydrogen models).
    * Lambda posts the grounded answer back to Slack via `chat.postMessage`.
 ## Architecture
-[architecture.jpeg]
+![architecture.jpeg]
 
 ## Tech Stack
 
